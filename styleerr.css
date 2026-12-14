@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {min-width: 100vw;
+min-height: 100vh;
+background-image: linear-gradient(to bottom right purple, blue, grey);
+overflow: hidden;
+}
+
+nav h2 {
+    color: #fff;
+
+}
+nav {
+    background-color: black; 
+    font-family:"Bitcount Grid Double", system-ui, -apple-system, sans-serif;
+    width: fit-content;
+    margin: 2rem auto;
+height: 100vh;
+background-image: linear-gradient(to top left, rgb(45, 46, 69), rgb(26, 30, 94), rgb(92, 18, 87));}
+
+nav hr {
+width: 5rem;
+height: 5px;
+background-color: rgb(11, 11, 33);
+border: blur(2px);
+margin:auto;
+}
+.notification_btn
+{
+    color: red;
+}
+.reminder_btn
+{color: rgb(48, 8, 96);}
